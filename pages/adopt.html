@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adopt or Volunteer - Margalla Paws Rescue</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Margalla Paws Rescue</h1>
+    <nav class="navbar">
+      <a href="../index.html">Home</a>
+      <a href="animals.html">Adoptable Animals</a>
+      <a href="adopt.html" class="active">Adopt / Volunteer</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="adopt">
+      <h2>Adopt, Foster or Volunteer</h2>
+
+      <form id="adoption-form">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="03XX-XXXXXXX">
+
+        <label for="animal-type">Animal You Are Interested In</label>
+        <select id="animal-type" name="animal-type" required>
+          <option value="">-- Select --</option>
+          <option value="dog">Dog</option>
+          <option value="cat">Cat</option>
+          <option value="rabbit">Rabbit</option>
+          <option value="any">Any</option>
+        </select>
+
+        <fieldset>
+          <legend>I Want To</legend>
+          <label><input type="radio" name="interest" value="adopt" checked> Adopt</label>
+          <label><input type="radio" name="interest" value="foster"> Foster</label>
+          <label><input type="radio" name="interest" value="volunteer"> Volunteer</label>
+        </fieldset>
+
+        <label for="message">Tell Us About Yourself</label>
+        <textarea id="message" name="message" rows="4" placeholder="Your home, experience with pets, are you able to take care of the respective pet, etc."></textarea>
+
+        <button type="submit">Submit Application</button>
+      </form>
+
+      <p id="confirmation-message"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Margalla Paws Rescue | EE-109203 Applications of ICT, Group Project</p>
+  </footer>
+
+  <script src="../js/form.js"></script>
+</body>
+</html>
