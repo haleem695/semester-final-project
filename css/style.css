@@ -1,0 +1,240 @@
+ /* Base & Layout Styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f9f9f6;
+    }
+
+    /* Header & Navigation */
+    header {
+      background-color: #2c5e3b;
+      color: #fff;
+      padding: 1.5rem 1rem;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    }
+
+    header h1 {
+      margin-bottom: 0.75rem;
+      font-size: 2rem;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .navbar a {
+      color: #fff;
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      font-weight: 500;
+      transition: background-color 0.2s;
+    }
+
+    .navbar a:hover,
+    .navbar a.active {
+      background-color: #1e4229;
+    }
+
+    /* Main Content Sections */
+    main {
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+    }
+
+    section {
+      background: #fff;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+      scroll-margin-top: 120px;
+    }
+
+    h2 {
+      color: #2c5e3b;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid #e2ece5;
+      padding-bottom: 0.5rem;
+    }
+
+    h3 {
+      color: #2c5e3b;
+      margin: 1.5rem 0 0.75rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+    }
+
+    /* Hero Image */
+    .hero-img {
+      width: 100%;
+      max-height: 400px;
+      object-fit: cover;
+      border-radius: 6px;
+      margin: 1rem 0;
+      background-color: #e2ece5;
+      display: block;
+    }
+
+    /* Team List */
+    #team ol {
+      padding-left: 1.5rem;
+      font-size: 1.05rem;
+    }
+
+    #team li {
+      margin-bottom: 0.4rem;
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0 1.5rem;
+    }
+
+    caption {
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+      color: #555;
+      text-align: left;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 0.75rem;
+      text-align: left;
+    }
+
+    th {
+      background-color: #2c5e3b;
+      color: #fff;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f4f8f5;
+    }
+
+    .status-available {
+      color: #2c5e3b;
+      font-weight: bold;
+    }
+
+    .status-adopted {
+      color: #888;
+      font-style: italic;
+    }
+
+    .status-treatment {
+      color: #c27803;
+      font-weight: bold;
+    }
+
+    /* Form Styling */
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    label {
+      font-weight: 600;
+      margin-top: 0.25rem;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 0.65rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 1rem;
+      font-family: inherit;
+    }
+
+    fieldset {
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      padding: 0.75rem 1rem;
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    legend {
+      font-weight: 600;
+      padding: 0 0.4rem;
+    }
+
+    fieldset label {
+      font-weight: normal;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      cursor: pointer;
+    }
+
+    button[type="submit"] {
+      background-color: #2c5e3b;
+      color: #fff;
+      border: none;
+      padding: 0.85rem 1.5rem;
+      font-size: 1rem;
+      font-weight: bold;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-top: 0.5rem;
+      transition: background-color 0.2s;
+    }
+
+    button[type="submit"]:hover {
+      background-color: #1e4229;
+    }
+
+    #confirmation-message {
+      margin-top: 1rem;
+      font-weight: bold;
+      color: #2c5e3b;
+      background-color: #e8f5e9;
+      padding: 0.75rem 1rem;
+      border-radius: 4px;
+      display: none;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #2c5e3b;
+      color: #fff;
+      text-align: center;
+      padding: 1.25rem;
+      margin-top: 2rem;
+    }
+
+    footer p {
+      margin: 0;
+      font-size: 0.95rem;
+    }
