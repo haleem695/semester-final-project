@@ -3,37 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Margalla Paws Rescue</title>
+  <meta name="description" content="Margalla Paws Rescue helps stray, injured and abandoned animals find loving homes. Adopt, foster or volunteer.">
+  <title>Home | Margalla Paws Rescue</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <header>
     <h1>Margalla Paws Rescue</h1>
-    <nav class="navbar">
-      <a href="index.html" class="active">Home</a>
+    <nav class="navbar" aria-label="Main">
+      <a href="index.html" class="active" aria-current="page">Home</a>
       <a href="pages/animals.html">Adoptable Animals</a>
       <a href="pages/adopt.html">Adopt / Volunteer</a>
       <a href="pages/about.html">About Us</a>
     </nav>
   </header>
 
-  <main>
-    <section id="intro">
-      <h2>Every Animal Deserves a Home</h2>
+  <main id="main-content">
+    <section id="intro" aria-labelledby="intro-heading">
+      <h2 id="intro-heading">Every Animal Deserves a Home</h2>
       <img src="image.jpg" alt="A rescued dog and cat resting together" class="hero-img">
       <p>
         Margalla Paws rescues stray, injured and abandoned animals and helps them
         find loving homes. We provide food, shelter and medical care, and we
         rely on adopters, foster families and volunteers to make it all
-        possible. Meet our animals, apply to adopt, or join us as a volunteer.
+        possible.
       </p>
+      <div class="actions">
+        <a href="pages/animals.html" class="button">Meet our animals</a>
+        <a href="pages/adopt.html" class="button secondary">Adopt or volunteer</a>
+      </div>
+    </section>
 
-      <h3>Our Team</h3>
+    <section id="team" aria-labelledby="team-heading">
+      <h2 id="team-heading">Our Team</h2>
       <ol>
-        <li>Abdul Haleem - 260401038</li>
-        <li>Noor Fatima - 260401013</li>
-        <li>Shan Muhammad - 260401043</li>
+        <li>Abdul Haleem (260401038)</li>
+        <li>Noor Fatima (260401013)</li>
+        <li>Shan Muhammad (260401043)</li>
       </ol>
     </section>
   </main>
@@ -41,6 +49,5 @@
   <footer>
     <p>&copy; 2026 Margalla Paws Rescue | EE-109203 Applications of ICT, Group Project</p>
   </footer>
-
 </body>
 </html>
